@@ -1,0 +1,14 @@
+
+JavaEnv/
+
+mysql-5.7.32-winx64/
+
+all-zip-files/
+
+idea-2022.3.2.win/
+
+idea-2022ÆÆ½â/
+
+*.zip
+
+*.exe
